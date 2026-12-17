@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Id": "alacritty-monitor-font",
+    "Name": "Alacritty Monitor Font",
+    "Description": "Adjust managed Alacritty windows when their output changes",
+    "Icon": "utilities-terminal",
+    "Version": "1.0.2",
+    "License": "MIT"
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "KPackageStructure": "KWin/Script"
+}

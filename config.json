@@ -1,0 +1,9 @@
+{
+  "internal_font_size": 11.0,
+  "external_font_size": 9.0,
+  "internal_prefixes": ["eDP-"],
+  "outputs": {
+    "eDP-1": 11.0,
+    "DP-3": 9.0
+  }
+}
